@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Anime Levels",
+  "version": "0.1.0",
+  "description": "Levels, skills and badges from your MyAnimeList.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnTi/4RRpR53qGCKCxybaKowQ164AFp5YyTTzWSd2dxXC7JIWCUaIJZOIsnJX/Ifooc7HQrHIsX6/K8/kPgt68diF2kbA0PW+MqXGlNvi4Rp6GP1stJTPTJ65RPAC8H1UzlQtZtP6SfCehe9iMxfn/KItxjwb6nTHcKe153QLnTJF+lk0gUzaUTE+tnTxeyXudTM8QwxSyg7CXjHquChPSovhB2VLiJ/kAfcsS48/94LVRV4sNfJyn0QhU/pu7pKn2YiFhRRiay+tN4mQaXJTNN/hUbYrddtEfl4ZFR9YzuxLztlTWiC97jh5ZEI5pCRxN+/2nTg3AtupLmp7zAZJoQIDAQAB",
+  "permissions": ["storage", "alarms", "identity"],
+  "host_permissions": [
+    "https://api.myanimelist.net/*",
+    "https://myanimelist.net/v1/oauth2/*",
+    "https://graphql.anilist.co/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Anime Levels" },
+  "options_page": "page.html"
+}

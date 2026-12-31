@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env*
+*.pem
+*backup*.json
+.DS_Store
+.claude/

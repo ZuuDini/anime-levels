@@ -1,0 +1,32 @@
+{
+  "xp": { "perEpisode": 10, "standardMinutes": 24, "minScale": 0.25, "maxScale": 8, "finishBonus": 50 },
+  "level": { "firstCost": 100, "costStep": 15 },
+  "skillLevel": { "firstCost": 50, "costStep": 10 },
+  "titles": [
+    { "level": 1, "title": "Newcomer" },
+    { "level": 5, "title": "Regular" },
+    { "level": 10, "title": "Night Owl" },
+    { "level": 20, "title": "Arc Survivor" },
+    { "level": 35, "title": "Season Veteran" },
+    { "level": 50, "title": "Final Form" },
+    { "level": 75, "title": "Living Legend" }
+  ],
+  "skills": {
+    "Strength": ["Action"],
+    "Intellect": ["Mystery", "Psychological"],
+    "Tech": ["Mecha", "Sci-Fi"],
+    "Heart": ["Drama", "Romance"],
+    "Nerve": ["Horror", "Thriller", "Suspense"],
+    "Spirit": ["Fantasy", "Adventure", "Supernatural"],
+    "Charm": ["Comedy", "Slice of Life"],
+    "Stamina": ["Sports"]
+  },
+  "badges": [
+    { "id": "mecha-convert", "name": "Mecha Convert", "how": "Finish 3 mecha shows", "kind": "genre", "value": "Mecha", "need": 3 },
+    { "id": "everyone-dies", "name": "Everyone Dies", "how": "Finish 5 shows tagged Tragedy", "kind": "tag", "value": "Tragedy", "minRank": 60, "need": 5 },
+    { "id": "second-chance", "name": "Second Chance", "how": "Finish a show you had put on hold or dropped", "kind": "comeback", "need": 1 },
+    { "id": "marathoner", "name": "Marathoner", "how": "Watch 12 episodes in one day", "kind": "day", "need": 12 },
+    { "id": "centurion", "name": "Centurion", "how": "Finish 100 shows", "kind": "finished", "need": 100 },
+    { "id": "time-traveler", "name": "Time Traveler", "how": "Finish shows from 4 different decades", "kind": "decades", "need": 4 }
+  ]
+}
